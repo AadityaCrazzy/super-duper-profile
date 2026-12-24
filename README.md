@@ -1,44 +1,46 @@
-<div align="center">
+# Aaditya Kumar Singh — Developer Portfolio
 
-# 🌐 Aaditya Singh — Personal Developer Portfolio
+Personal portfolio for my work across front-end development, interface design, AI experiments, and interactive 3D experiences.
 
-**Showcasing web engineering projects, technical skills, and digital builds.**
+[![Live portfolio](https://img.shields.io/badge/Live%20Portfolio-Visit-6366f1?style=for-the-badge)](https://aadityacrazzy.github.io/super-duper-profile/)
+[![Built with HTML](https://img.shields.io/badge/Built%20with-HTML%20%7C%20CSS%20%7C%20JavaScript-111827?style=for-the-badge)](#technology)
+[![Hosted on GitHub Pages](https://img.shields.io/badge/Hosted%20on-GitHub%20Pages-222222?style=for-the-badge&logo=githubpages)](https://pages.github.com/)
 
-[![Live Site](https://img.shields.io/badge/Live_Demo-Visit_Portfolio-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white)](https://aadityacrazzy.github.io/super-duper-profile/)
-[![GitHub Repo](https://img.shields.io/badge/Repository-super--duper--profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AadityaCrazzy/super-duper-profile)
-[![Status](https://img.shields.io/badge/Deployment-Active-brightgreen?style=for-the-badge)]()
+## About
 
-</div>
+This is a responsive, single-page portfolio designed to bring my projects, skills, creative work, and contact links together. It uses a dark visual theme, interactive motion, and a layout that adapts to mobile and desktop screens.
 
----
+## What you'll find
 
-## 📖 Overview
+- **Featured work:** Library Management System, Loopy AI Video Creator, BeatDrop AI Content Engine, NexusAI, AetherStudio 3D, VeloceCart, and CampusPulse.
+- **Interactive 3D:** A Three.js/WebGL showcase with motion-focused visuals.
+- **Development and design:** Skills, services, project details, and selected achievements.
+- **Creative work:** AI and creator features, reels, and a photo gallery.
+- **Project planning:** An interactive scope and turnaround estimator.
+- **Contact:** Direct email and Instagram links.
 
-**`super-duper-profile`** is my personal developer portfolio hosted on [GitHub Pages](https://aadityacrazzy.github.io/super-duper-profile/). It serves as a central hub to highlight my featured projects, core technical stack, and direct contact channels in a fast, responsive, and distraction-free interface.
+## Technology
 
----
+- HTML5, CSS, and modern JavaScript
+- Tailwind CSS for styling
+- Three.js for 3D/WebGL experiences
+- Lucide icons and canvas-confetti
+- Inter from Google Fonts
 
-## ✨ Key Highlights
+The page is static and has no build step. It loads several frontend libraries and the font from their public CDNs.
 
-- **Responsive Architecture:** Fluid layout engineered to adapt seamlessly across mobile, tablet, and desktop viewports.
-- **Project Showcase:** Curated presentation of live web applications, tools, and development experiments.
-- **Performance-First:** Zero-bloat frontend built for instant load times and smooth navigation.
-- **Continuous Deployment:** Automated publishing pipeline via GitHub Pages directly from the `main` branch.
+## Run locally
 
----
+1. Download or clone this repository.
+2. Open `index.html` in a browser. Keep the `assets/` directory alongside it so the local images load.
 
-## 🛠️ Tech Stack & Tools
+## Deploy
 
-| Category | Technologies |
-| :--- | :--- |
-| **Core Frontend** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
-| **Hosting & CI/CD** | ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=flat-square&logo=githubpages&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
+The site is configured for GitHub Pages at [aadityacrazzy.github.io/super-duper-profile](https://aadityacrazzy.github.io/super-duper-profile/). To publish from this repository, select the `main` branch and `/ (root)` as the GitHub Pages source in the repository's Pages settings.
 
----
+## Contact
 
-## 📂 Repository Structure
+- **Email:** [adi20040930@gmail.com](mailto:adi20040930@gmail.com)
+- **Instagram:** [@aaditya27_1](https://www.instagram.com/aaditya27_1/)
+- **GitHub:** [@AadityaCrazzy](https://github.com/AadityaCrazzy)
 
-```text
-super-duper-profile/
-├── index.html          # Core portfolio markup & entry point
-└── README.md           # Project documentation
