@@ -1,46 +1,62 @@
+<div align="center">
+
 # Aaditya Kumar Singh — Developer Portfolio
 
-Personal portfolio for my work across front-end development, interface design, AI experiments, and interactive 3D experiences.
+**A sleek, responsive, single-page developer portfolio showcasing front-end engineering, UI/UX design, AI experiments, and interactive 3D/WebGL experiences.**
 
-[![Live portfolio](https://img.shields.io/badge/Live%20Portfolio-Visit-6366f1?style=for-the-badge)](https://aadityacrazzy.github.io/super-duper-profile/)
-[![Built with HTML](https://img.shields.io/badge/Built%20with-HTML%20%7C%20CSS%20%7C%20JavaScript-111827?style=for-the-badge)](#technology)
-[![Hosted on GitHub Pages](https://img.shields.io/badge/Hosted%20on-GitHub%20Pages-222222?style=for-the-badge&logo=githubpages)](https://pages.github.com/)
+[![Live Demo](https://img.shields.io/badge/Live_Portfolio-Visit_Site-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://aadityacrazzy.github.io/super-duper-profile/)
+[![GitHub Pages](https://img.shields.io/badge/Hosted_On-GitHub_Pages-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AadityaCrazzy/super-duper-profile)
+[![HTML5](https://img.shields.io/badge/HTML5-100%25-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+[![Three.js](https://img.shields.io/badge/Three.js-WebGL-000000?style=for-the-badge&logo=three.js&logoColor=white)](https://threejs.org/)
 
-## About
+[View Live Portfolio](https://aadityacrazzy.github.io/super-duper-profile/) · [Report a Bug](https://github.com/AadityaCrazzy/super-duper-profile/issues) · [Connect via Email](mailto:adi20040930@gmail.com)
 
-This is a responsive, single-page portfolio designed to bring my projects, skills, creative work, and contact links together. It uses a dark visual theme, interactive motion, and a layout that adapts to mobile and desktop screens.
+</div>
 
-## What you'll find
+---
 
-- **Featured work:** Library Management System, Loopy AI Video Creator, BeatDrop AI Content Engine, NexusAI, AetherStudio 3D, VeloceCart, and CampusPulse.
-- **Interactive 3D:** A Three.js/WebGL showcase with motion-focused visuals.
-- **Development and design:** Skills, services, project details, and selected achievements.
-- **Creative work:** AI and creator features, reels, and a photo gallery.
-- **Project planning:** An interactive scope and turnaround estimator.
-- **Contact:** Direct email and Instagram links.
+## ✨ Overview
 
-## Technology
+Designed with a dark aesthetic, smooth motion, and responsive layouts, this portfolio brings together my development projects, creative work, technical skills, and client planning tools into one fast, zero-build static web experience.
 
-- HTML5, CSS, and modern JavaScript
-- Tailwind CSS for styling
-- Three.js for 3D/WebGL experiences
-- Lucide icons and canvas-confetti
-- Inter from Google Fonts
+### Key Highlights
+- **Interactive 3D/WebGL Showcase:** Motion-focused 3D visuals powered by Three.js.
+- **Responsive Dark UI:** Built to adapt seamlessly across mobile, tablet, and desktop screens.
+- **Project Planning Tool:** An interactive scope and turnaround estimator for potential collaborators.
+- **Creative Gallery:** Curated AI experiments, creator features, reels, and a photo gallery.
+- **Zero-Build Architecture:** Lightweight static HTML/CSS/JS setup that loads instantly without bundlers.
 
-The page is static and has no build step. It loads several frontend libraries and the font from their public CDNs.
+---
 
-## Run locally
+## 🚀 Featured Projects
 
-1. Download or clone this repository.
-2. Open `index.html` in a browser. Keep the `assets/` directory alongside it so the local images load.
+| Project | Category / Focus |
+| :--- | :--- |
+| **Library Management System** | Full-featured management & utility web app |
+| **Loopy AI Video Creator** | AI-powered video creation workflow |
+| **BeatDrop AI Content Engine** | Automated AI content generation |
+| **NexusAI** | Modern AI interface & experimentation |
+| **AetherStudio 3D** | Interactive 3D & WebGL visual experience |
+| **VeloceCart** | Sleek e-commerce storefront UI |
+| **CampusPulse** | Student/campus-focused web platform |
 
-## Deploy
+---
 
-The site is configured for GitHub Pages at [aadityacrazzy.github.io/super-duper-profile](https://aadityacrazzy.github.io/super-duper-profile/). To publish from this repository, select the `main` branch and `/ (root)` as the GitHub Pages source in the repository's Pages settings.
+## 🛠️ Tech Stack
 
-## Contact
+- **Core:** HTML5, CSS3, Modern JavaScript (ES6+)
+- **Styling:** Tailwind CSS (CDN)
+- **3D & Graphics:** Three.js / WebGL, `canvas-confetti`
+- **Icons & Typography:** Lucide Icons, Inter (Google Fonts)
+- **Hosting & SEO:** GitHub Pages with custom SEO metadata
 
-- **Email:** [adi20040930@gmail.com](mailto:adi20040930@gmail.com)
-- **Instagram:** [@aaditya27_1](https://www.instagram.com/aaditya27_1/)
-- **GitHub:** [@AadityaCrazzy](https://github.com/AadityaCrazzy)
+---
 
+## 📂 Project Structure
+
+```text
+super-duper-profile/
+├── assets/          # Local images and portfolio media
+├── index.html       # Main single-page portfolio & scripts
+└── README.md        # Project documentation
